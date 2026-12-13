@@ -1,6 +1,6 @@
 # 斐讯 K2P（MT7621AT + 硬改 512MB DDR3 + 32MB SPI NOR）· ImmortalWrt 25.12 云编译
 
-独立仓库，只编 K2P，不跟红米 AX6000 混。
+
 
 - **硬件**：MT7621AT + 硬改 512MB DDR3 + 32MB SPI NOR（A2 版）
 - **源码**：`immortalwrt/immortalwrt` @ `openwrt-25.12`（ramips MT7621）
